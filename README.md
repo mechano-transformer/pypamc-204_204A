@@ -1,13 +1,15 @@
 # pypamc_204 / pypamc_204a
 
+PAMC-204 / PAMC-204A対応
+
 [![PyPI](https://img.shields.io/pypi/v/pypamc-204)](https://pypi.org/project/pypamc-204/)
 [![Python](https://img.shields.io/pypi/pyversions/pypamc-204)](https://pypi.org/project/pypamc-204/)
-[![テスト](https://github.com/mechano-transformer/pypamc-204/actions/workflows/test.yml/badge.svg)](https://github.com/mechano-transformer/pypamc-204/actions/workflows/test.yml)
+[![テスト](https://github.com/mechano-transformer/pypamc-204_204A/actions/workflows/test.yml/badge.svg)](https://github.com/mechano-transformer/pypamc-204_204A/actions/workflows/test.yml)
 
 PAMC-204 / PAMC-204A / PAMC-204-RJ ピエゾアシストモーターコントローラ用 Python ライブラリ
 
 - **PyPI:** https://pypi.org/project/pypamc-204/
-- **GitHub:** https://github.com/mechano-transformer/pypamc-204
+- **GitHub:** https://github.com/mechano-transformer/pypamc-204_204A
 
 ## インストール
 
@@ -18,7 +20,7 @@ pip install pypamc_204
 開発版（ローカルインストール）：
 
 ```bash
-cd pypamc-204
+cd pypamc-204_204A
 pip install -e .
 ```
 
@@ -32,8 +34,8 @@ pip install -e .
 ### 1. リポジトリをクローン
 
 ```bash
-git clone https://github.com/mechano-transformer/pypamc-204.git
-cd pypamc-204
+git clone https://github.com/mechano-transformer/pypamc-204_204A.git
+cd pypamc-204_204A
 ```
 
 ### 2. 仮想環境（venv）を作成・有効化
